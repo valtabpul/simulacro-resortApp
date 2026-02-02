@@ -64,72 +64,17 @@
       "userId": 2,
       "items": [
         {
-          "id": 2,
-          "name": "hamburguesa doble",
-          "category": "burguers",
-          "price": 50000,
-          "img": "burgerDoble.jpg"
-        },
-        {
-          "id": 1,
-          "name": "hamburguesa",
-          "category": "burguers",
-          "price": 20000,
-          "img": "burguer.jpg"
+          "id": 3,
+          "name": "pizza",
+          "category": "pizza",
+          "price": 25000,
+          "img": "pizza.jpg"
         }
       ],
-      "total": 70000,
+      "total": 25000,
       "status": "pendiente",
-      "fecha": "31/1/2026, 17:30:59",
+      "fecha": "1/2/2026, 11:05:17 p. m.",
       "id": 1
-    },
-    {
-      "userId": 2,
-      "items": [
-        {
-          "id": 1,
-          "name": "hamburguesa",
-          "category": "burguers",
-          "price": 20000,
-          "img": "burguer.jpg"
-        }
-      ],
-      "total": 20000,
-      "status": "pendiente",
-      "fecha": "31/1/2026, 18:03:07",
-      "id": 3
-    },
-    {
-      "userId": 2,
-      "items": [
-        {
-          "id": 2,
-          "name": "hamburguesa doble",
-          "category": "burguers",
-          "price": 50000,
-          "img": "burgerDoble.jpg"
-        }
-      ],
-      "total": 50000,
-      "status": "listo",
-      "fecha": "31/1/2026, 18:06:26",
-      "id": 4
-    },
-    {
-      "userId": 2,
-      "items": [
-        {
-          "id": 1,
-          "name": "hamburguesa",
-          "category": "burguers",
-          "price": 20000,
-          "img": "burguer.jpg"
-        }
-      ],
-      "total": 20000,
-      "status": "entregado",
-      "fecha": "31/1/2026, 18:07:56",
-      "id": 5
     }
   ]
 }
