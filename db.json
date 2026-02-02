@@ -1,0 +1,135 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "vale",
+      "email": "admin@gmail.com",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "name": "juan",
+      "email": "r@gmail.com",
+      "password": "1",
+      "role": "visitante",
+      "id": 2
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "hamburguesa",
+      "category": "burguers",
+      "price": 20000,
+      "img": "burguer.jpg"
+    },
+    {
+      "id": 2,
+      "name": "hamburguesa doble",
+      "category": "burguers",
+      "price": 50000,
+      "img": "burgerDoble.jpg"
+    },
+    {
+      "id": 3,
+      "name": "pizza",
+      "category": "pizza",
+      "price": 25000,
+      "img": "pizza.jpg"
+    },
+    {
+      "id": 4,
+      "name": "drink",
+      "category": "bebidas",
+      "price": 8000,
+      "img": "drink.jpg"
+    },
+    {
+      "id": 5,
+      "name": "donas",
+      "category": "dulces",
+      "price": 40000,
+      "img": "donas.jpg"
+    },
+    {
+      "id": 6,
+      "name": "papasFrancesas",
+      "category": "papas",
+      "price": 10000,
+      "img": "papasFrancesas.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "userId": 2,
+      "items": [
+        {
+          "id": 2,
+          "name": "hamburguesa doble",
+          "category": "burguers",
+          "price": 50000,
+          "img": "burgerDoble.jpg"
+        },
+        {
+          "id": 1,
+          "name": "hamburguesa",
+          "category": "burguers",
+          "price": 20000,
+          "img": "burguer.jpg"
+        }
+      ],
+      "total": 70000,
+      "status": "pendiente",
+      "fecha": "31/1/2026, 17:30:59",
+      "id": 1
+    },
+    {
+      "userId": 2,
+      "items": [
+        {
+          "id": 1,
+          "name": "hamburguesa",
+          "category": "burguers",
+          "price": 20000,
+          "img": "burguer.jpg"
+        }
+      ],
+      "total": 20000,
+      "status": "pendiente",
+      "fecha": "31/1/2026, 18:03:07",
+      "id": 3
+    },
+    {
+      "userId": 2,
+      "items": [
+        {
+          "id": 2,
+          "name": "hamburguesa doble",
+          "category": "burguers",
+          "price": 50000,
+          "img": "burgerDoble.jpg"
+        }
+      ],
+      "total": 50000,
+      "status": "listo",
+      "fecha": "31/1/2026, 18:06:26",
+      "id": 4
+    },
+    {
+      "userId": 2,
+      "items": [
+        {
+          "id": 1,
+          "name": "hamburguesa",
+          "category": "burguers",
+          "price": 20000,
+          "img": "burguer.jpg"
+        }
+      ],
+      "total": 20000,
+      "status": "entregado",
+      "fecha": "31/1/2026, 18:07:56",
+      "id": 5
+    }
+  ]
+}
